@@ -1,0 +1,1 @@
+กรุณานำไฟล์ .jar ของมอด Recruits และ Create (สำหรับ Minecraft 1.21.1 NeoForge) มาวางไว้ในโฟลเดอร์นี้ก่อนสั่ง gradle build

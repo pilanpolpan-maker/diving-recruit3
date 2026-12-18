@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="recruitsdiving"
+version="1.0.0"
+displayName="Recruits Diving Addon"
+description='''
+Addon mod for Recruits and Create (1.21.1 NeoForge) that allows recruits to swim like Drowned or walk underwater when wearing Create diving gear.
+'''
+
+[[mixins]]
+config="recruitsdiving.mixins.json"
+
+[[dependencies.recruitsdiving]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.recruitsdiving]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.recruitsdiving]]
+    modId="recruits"
+    type="required"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.recruitsdiving]]
+    modId="create"
+    type="optional"
+    versionRange="[0.5,)"
+    ordering="AFTER"
+    side="BOTH"
